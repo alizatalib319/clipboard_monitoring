@@ -15,8 +15,6 @@ The security problem is data leakage and cheating during online examinations. St
 ## What Attack Does This Prevent?
 It helps prevent academic cheating and unauthorized information transfer. It does not completely stop the attack, but it detects and records suspicious copy-paste activity so that administrators can investigate.
 
-## How Is It Implemented?
-_[Fill in by your group]_
 
 ## Setup
 ```bash
